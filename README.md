@@ -86,6 +86,8 @@ Plateforme e-commerce
 - Plateforme dédiée à la vente en ligne d'accessoires et d'ordinateurs
 - **Tech Stack**: Full Stack Web + Mobile
 
+- <img width="1408" height="768" alt="veille" src="https://github.com/user-attachments/assets/b17de3c3-5f42-49c7-af05-5601307b4537" />
+
 ---
 
 ## 💞️ Ouvert à collaborer sur
@@ -118,3 +120,6 @@ Plateforme e-commerce
 ---
 
 ⭐ Si mes projets vous intéressent, **n'hésitez pas à me suivre ou collaborer** !
+
+
+
