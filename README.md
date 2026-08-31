@@ -55,7 +55,7 @@ Odoo • Figma
 
 ### 💬 **Langues**
 ```
-Français (natif) • Anglais (courant) • Dioula
+Français  • Anglais (courant) • Dioula
 ```
 
 ---
@@ -79,12 +79,12 @@ Système de gestion d'établissement scolaire
 ### 💰 **Projet 2: Vendix**
 Système de gestion d'entreprise
 - Application permettant aux entreprises d'avoir une vue globale sur leurs ventes, stocks et réapprovisionnements
-- **Tech Stack**: Spring Boot + Frontend Web
+- **Tech Stack**: Django + Frontend Web
 
 ### 🛒 **Projet 3: Marketplace**
 Plateforme e-commerce
 - Plateforme dédiée à la vente en ligne d'accessoires et d'ordinateurs
-- **Tech Stack**: Full Stack Web + Mobile
+- **Tech Stack**: Spring boot+ Mobile
 
 - <img width="1408" height="768" alt="veille" src="https://github.com/user-attachments/assets/b17de3c3-5f42-49c7-af05-5601307b4537" />
 
